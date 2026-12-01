@@ -1,5 +1,4 @@
 [workspace]
-authors = ["Matthew Feickert <matthew.feickert@cern.ch>"]
 channels = ["conda-forge"]
 description = "pyhf user guide"
 name = "pyhf-tutorial"
@@ -7,25 +6,24 @@ platforms = ["linux-64", "osx-64", "osx-arm64"]
 version = "0.7.6"
 
 [dependencies]
-python = ">=3.13.9,<3.14"
 pyhf = "0.7.6.*"
-uproot = ">=5.6.8,<6"
-iminuit = ">=2.32.0,<3"
-matplotlib-base = ">=3.10.8,<4"
-requests = ">=2.32.5,<3"
+uproot = ">=5.7.8,<6"
+iminuit = ">=2.33.0,<3"
+matplotlib-base = ">=3.11.2,<4"
+requests = ">=2.34.2,<3"
 # visualization
-ipywidgets = ">=8.1.8,<9"
-ipympl = ">=0.9.8,<0.10"
-pandas = ">=2.3.3,<3"
-altair = ">=6.0.0,<7"
-rich = ">=14.2.0,<15"
+ipywidgets = ">=8.1.9,<9"
+ipympl = ">=0.10.0,<0.11"
+pandas = ">=3.1.2,<4"
+altair = ">=6.3.0,<7"
+rich = ">=15.0.0,<16"
 # comparison
-root_base = ">=6.36.4,<7"
-jq = ">=1.8.1,<2"
+root_base = ">=6.40.4,<7"
+jq = ">=1.8.2,<2"
 
 [feature.lab.dependencies]
-notebook = ">=7.5.0,<8"
-jupyterlab = ">=4.5.0,<5"
+notebook = ">=7.6.5,<8"
+jupyterlab = ">=4.6.6,<5"
 
 [feature.lab.tasks.lab]
 description = "Launch Jupyer Lab and explore the user guide notebooks"
@@ -48,7 +46,7 @@ cmd = "jupyter-book start"
 cwd = "book"
 
 [feature.book.dependencies]
-jupyter-book = ">=2.0.2,<3"
+jupyter-book = ">=2.2.0,<3"
 
 [feature.jupyterlite.tasks.build-lite]
 description = "Build JupyterLite version of book"
@@ -75,9 +73,9 @@ rm -rf book/jupyterlite.ipynb
 """
 
 [feature.jupyterlite.dependencies]
-jupyterlite = ">=0.7.0,<0.8"
-jupyterlite-pyodide-kernel = ">=0.7.0,<0.8"
-jupytext = ">=1.18.1,<2"
+jupyterlite = ">=0.8.7,<0.9"
+jupyterlite-pyodide-kernel = ">=0.8.7,<0.9"
+jupytext = ">=1.19.7,<2"
 
 [environments]
 lab = ["lab"]
