@@ -151,7 +151,7 @@ The 'minuit' extra installs [`iminuit`](https://iminuit.readthedocs.io/).
 
 ::::
 
-See our [installation docs](https://pyhf.readthedocs.io/en/v0.7.6/installation.html) for more information about installation options.
+See our [installation docs](https://pyhf.readthedocs.io/en/v0.8.0/installation.html) for more information about installation options.
 
 ### Dependencies for this tutorial
 
@@ -192,11 +192,11 @@ then install from the included `requirements.txt` in the top level `book/` direc
 (pyhf-tutorial) $ pyhf --citation
 @software{pyhf,
   author = {Lukas Heinrich and Matthew Feickert and Giordon Stark},
-  title = "{pyhf: v0.7.6}",
-  version = {0.7.6},
+  title = "{pyhf: v0.8.0}",
+  version = {0.8.0},
   doi = {10.5281/zenodo.1169739},
   url = {https://doi.org/10.5281/zenodo.1169739},
-  note = {https://github.com/scikit-hep/pyhf/releases/tag/v0.7.6}
+  note = {https://github.com/scikit-hep/pyhf/releases/tag/v0.8.0}
 }
 
 @article{pyhf_joss,
@@ -213,7 +213,7 @@ then install from the included `requirements.txt` in the top level `book/` direc
 }
 ```
 
-Alternatively, [check the website](https://pyhf.readthedocs.io/en/v0.7.6/citations.html).
+Alternatively, [check the website](https://pyhf.readthedocs.io/en/v0.8.0/citations.html).
 
 ### Statistics References
 

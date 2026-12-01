@@ -6,7 +6,7 @@ if [[ "$(uname -m)" != "x86_64" ]]; then
     docker run --privileged --rm tonistiigi/binfmt --install amd64
 fi
 
-BUILD_IMAGE="python:3.12-slim-bookworm"
+BUILD_IMAGE="python:3.14-slim-bookworm"
 docker pull \
     --platform linux/amd64 \
     "${BUILD_IMAGE}"
@@ -21,12 +21,11 @@ docker run \
     /bin/bash -c "\
         python -m venv venv && . venv/bin/activate \
         && python -m pip --no-cache-dir install --upgrade uv \
-        && cat /read/binder/requirements.txt /read/book/requirements.txt > requirements.txt \
         && mkdir -p book \
         && uv pip compile \
             --generate-hashes \
             --output-file=book/requirements.lock \
-            requirements.txt \
+            /read/book/requirements.txt \
         && cp book/requirements.lock /write \
         "
 # Ensure owned by user and not root

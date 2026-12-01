@@ -1,12 +1,11 @@
-pyhf[xmlio,minuit,contrib]==0.7.6
+pyhf[xmlio,minuit,contrib]==0.8.0
 # visualization
-ipywidgets~=8.1.8
-ipympl~=0.9.8
-pandas~=2.3.3
-altair~=6.0.0
-rich==14.2.0
+ipywidgets~=8.1.9
+ipympl~=0.10.0
+pandas~=3.1.2
+altair~=6.3.0
 # jupyter notebooks
-notebook>=7.0.0
-jupyterlab>=4.0.3
+notebook>=7.6.5
+jupyterlab>=4.6.6
 # book
-jupyter-book==2.0.2
+jupyter-book==2.2.0
