@@ -14,10 +14,8 @@
 # * Alternatively, from the `Run` menu select `Run All Cells`.
 
 # %%
-import micropip
-
 # Install pyhf in the browser
-await micropip.install(["pyhf==0.7.6", "matplotlib>=3.0.0"])
+# %pip install -q "pyhf==0.8.0" "matplotlib>=3.0.0"
 # %matplotlib inline
 import pyhf
 
@@ -27,7 +25,5 @@ import pyhf
 # Based on the way that Pyodide works with [third party packages](https://pyodide.org/en/stable/usage/packages-in-pyodide.html), you'll need to place the following cell at the top of each notebook that you'll use `pyhf` in.
 
 # %%
-import micropip
-
 # Install pyhf in the browser
-await micropip.install(["pyhf==0.7.6", "matplotlib>=3.0.0"])
+# %pip install -q "pyhf==0.8.0" "matplotlib>=3.0.0"
